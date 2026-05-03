@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta name="description" content="Best money tips and tools for students in India. Learn saving, budgeting and side hustles.">
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Fundora - Smart Money for Students</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+body {
+    background: #0f172a;
+    color: white;
+}
+
+/* NAVBAR */
+nav {
+    display: flex;
+    justify-content: space-between;
+    padding: 20px 50px;
+    background: rgba(0,0,0,0.3);
+    backdrop-filter: blur(10px);
+}
+
+nav h2 {
+    color: #38bdf8;
+}
+
+nav a {
+    color: white;
+    margin-left: 20px;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #38bdf8;
+}
+
+/* HERO */
+.hero {
+    text-align: center;
+    padding: 100px 20px;
+}
+
+.hero h1 {
+    font-size: 50px;
+    background: linear-gradient(to right, #38bdf8, #6366f1);
+    -webkit-background-clip: text;
+    color: transparent;
+}
+
+.hero p {
+    margin-top: 20px;
+    color: #cbd5f5;
+    font-size: 18px;
+}
+
+.hero button {
+    margin-top: 30px;
+    padding: 12px 25px;
+    border: none;
+    background: #38bdf8;
+    color: black;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+/* CARDS */
+.container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+    padding: 50px;
+}
+
+.card {
+    background: #1e293b;
+    padding: 20px;
+    border-radius: 15px;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    background: #334155;
+}
+
+.card h3 a {
+    color: #38bdf8;
+    text-decoration: none;
+}
+
+.card p {
+    margin-top: 10px;
+    color: #cbd5f5;
+}
+
+/* FOOTER */
+footer {
+    text-align: center;
+    padding: 20px;
+    color: #94a3b8;
+}
+</style>
+</head>
+
+<body>
+
+<nav>
+    <h2>Fundora</h2>
+    <div>
+        <a href="#">Home</a>
+        <a href="#">Blog</a>
+        <a href="#">About</a>
+        <a href="#">Contact</a>
+    </div>
+</nav>
+
+<section class="hero">
+    <h1>Build Your Money Game Early 💸</h1>
+    <p>Learn saving, earning and smart financial habits as a student</p>
+    <button onclick="scrollToContent()">Explore</button>
+</section>
+
+<div class="container" id="content">
+
+    <div class="card">
+        <h3><a href="save-money.html">💡 Save Money Smartly</a></h3>
+        <p>Start saving even with ₹0 income using simple strategies.</p>
+    </div>
+
+    <div class="card">
+        <h3><a href="side-hustles.html">💻 Side Hustles</a></h3>
+        <p>Discover ways to earn online without investment.</p>
+    </div>
+
+    <div class="card">
+        <h3><a href="budgeting.html">📊 Budgeting</a></h3>
+        <p>Control your expenses and build discipline.</p>
+    </div>
+
+    <div class="card">
+    <h3><a href="budget-calculator.html">🧮 Budget Calculator</a></h3>
+    <p>Calculate your savings instantly.</p>
+</div>
+
+<div class="card">
+<h3><a href="emi-calculator.html">💳 EMI Calculator</a></h3>
+<p>Calculate your monthly loan EMI.</p>
+</div>
+
+<div class="card">
+<h3><a href="age-calculator.html">🎂 Age Calculator</a></h3>
+<p>Find your exact age instantly.</p>
+</div>
+
+<div class="card">
+<h3><a href="password-generator.html">🔐 Password Generator</a></h3>
+<p>Create secure passwords in one click.</p>
+</div>
+
+</div>
+
+<footer>
+    <p>© 2026 Fundora | Built for Students 🚀</p>
+</footer>
+
+<script>
+function scrollToContent() {
+    document.getElementById("content").scrollIntoView({ behavior: "smooth" });
+}
+</script>
+
+</body>
+</html>

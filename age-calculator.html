@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html>
+<head><meta name="description" content="Best money tips and tools for students in India. Learn saving, budgeting and side hustles.">
+    
+<title>Age Calculator</title>
+<style>
+body {font-family:'Segoe UI'; background:#0f172a; color:white; text-align:center; padding:50px;}
+input,button{padding:10px;margin:10px;border-radius:8px;border:none;}
+button{background:#38bdf8;}
+</style>
+</head>
+
+<body>
+
+<h1>🎂 Age Calculator</h1>
+
+<input type="date" id="dob">
+<button onclick="calcAge()">Calculate</button>
+
+<h2 id="result"></h2>
+
+<script>
+function calcAge(){
+let dob = new Date(document.getElementById("dob").value);
+let today = new Date();
+
+let age = today.getFullYear() - dob.getFullYear();
+
+document.getElementById("result").innerText = "Your Age: " + age;
+}
+</script>
+
+</body>
+</html>

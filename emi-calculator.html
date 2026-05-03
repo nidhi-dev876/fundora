@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+   <meta name="description" content="Use this free EMI calculator in India to calculate your monthly loan EMI instantly. Simple, fast and accurate.">
+<meta charset="UTF-8">
+<title>EMI Calculator</title>
+<style>
+body {font-family: 'Segoe UI'; background:#0f172a; color:white; text-align:center; padding:50px;}
+input, button {padding:10px; margin:10px; border-radius:8px; border:none;}
+button {background:#38bdf8; cursor:pointer;}
+</style>
+</head>
+
+<body>
+
+<h1>💳 EMI Calculator</h1>
+
+<input type="number" id="loan" placeholder="Loan Amount ₹"><br>
+<input type="number" id="rate" placeholder="Interest Rate (%)"><br>
+<input type="number" id="months" placeholder="Months"><br>
+
+<button onclick="calcEMI()">Calculate</button>
+
+<h2 id="result"></h2>
+
+<script>
+function calcEMI(){
+let P = document.getElementById("loan").value;
+let R = document.getElementById("rate").value / 12 / 100;
+let N = document.getElementById("months").value;
+
+let emi = (P * R * Math.pow(1+R,N)) / (Math.pow(1+R,N)-1);
+
+document.getElementById("result").innerText = "EMI: ₹ " + emi.toFixed(2);
+}
+</script>
+
+</body>
+</html>
+<h2>About EMI Calculator</h2>
+<p>This EMI calculator helps you calculate your monthly loan payment quickly. It is useful for home loans, personal loans, and education loans in India.</p>
+
+<h2>How to Use</h2>
+<p>Enter your loan amount, interest rate, and duration in months. Click calculate to see your EMI instantly.</p>
+
+<h2>Benefits</h2>
+<ul>
+<li>Instant calculation</li>
+<li>Accurate results</li>
+<li>Free to use</li>
+</ul>
